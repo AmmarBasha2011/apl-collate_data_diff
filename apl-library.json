@@ -1,0 +1,20 @@
+{
+  "name": "collate_data_diff",
+  "package": "collate-data-diff",
+  "version": "1.0.0",
+  "title": "مكتبة collate_data_diff — مكتبة data_diff للغة APL للغة APL",
+  "description": "مكتبة data_diff للغة APL. كلمات عربية للغة APL تلف حزمة data_diff.",
+  "entry": "collate_data_diff_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "collate-data-diff"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "collate_data_diff"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-collate_data_diff"
+}
